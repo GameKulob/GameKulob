@@ -5,102 +5,109 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GAMEKULOB - Jailbreak</title>
+
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- background:#050b18;
- color:white;
- font-family:Arial,sans-serif;
+* {
+    box-sizing: border-box;
 }
-header{
- text-align:center;
- padding:45px 15px;
- background:linear-gradient(135deg,#06152f,#092b62,#050b18);
- border-bottom:2px solid #078cff;
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #050b1b;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
 }
-.logo{
- font-size:42px;
- font-weight:900;
- color:#25aaff;
- text-shadow:0 0 15px #078cff;
+
+header {
+    padding: 35px 15px 15px;
 }
-header p{color:#b9d9ff;letter-spacing:3px}
-main{max-width:800px;margin:40px auto;padding:15px}
-h2{text-align:center;color:#35aaff;margin-bottom:35px}
-.choice{
- display:block;
- text-align:center;
- text-decoration:none;
- background:#0b1930;
- border:1px solid #087cff;
- border-radius:15px;
- padding:25px;
- margin:20px 0;
- color:#35aaff;
- font-size:27px;
- font-weight:bold;
- box-shadow:0 0 15px #087cff33;
- transition:.3s;
+
+h1 {
+    color: #00c8ff;
+    font-size: 38px;
+    text-shadow: 0 0 15px #008cff;
+    margin-bottom: 10px;
 }
-.choice:hover{
- background:#102b50;
- box-shadow:0 0 25px #078cff;
- transform:scale(1.02);
+
+.subtitle {
+    color: #b8dfff;
+    font-size: 16px;
 }
-.choice small{
- display:block;
- color:#b9d9ff;
- font-size:14px;
- margin-top:10px;
+
+h2 {
+    margin-top: 35px;
+    color: #00c8ff;
+    font-size: 28px;
 }
-.back{
- display:block;
- text-align:center;
- margin-top:35px;
- color:#35aaff;
- text-decoration:none;
+
+.buttons {
+    width: 90%;
+    max-width: 550px;
+    margin: 35px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
 }
-footer{
- text-align:center;
- padding:30px;
- color:#7894b8;
- border-top:1px solid #12365e;
- margin-top:50px;
+
+.choice {
+    display: block;
+    padding: 25px;
+    border: 2px solid #00c8ff;
+    border-radius: 18px;
+    color: white;
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+    background: #071a36;
+    box-shadow: 0 0 15px #008cff;
+    transition: 0.3s;
+}
+
+.choice:hover {
+    background: #003d70;
+    box-shadow: 0 0 30px #00c8ff;
+    transform: scale(1.04);
+}
+
+footer {
+    margin-top: 60px;
+    padding: 20px;
+    color: #75bfff;
+    border-top: 1px solid #12365c;
 }
 </style>
 </head>
+
 <body>
 
 <header>
- <div class="logo">🎮 GAMEKULOB</div>
- <p>PLAYSTATION 4 JAILBREAK CENTER</p>
+    <h1>GAMEKULOB</h1>
+    <div class="subtitle">PLAYSTATION 4 HOMEBREW CENTER</div>
 </header>
 
-<main>
-<h2>🔓 SELECT FIRMWARE</h2>
+<h2>🔓 JAILBREAK</h2>
 
-<a class="choice" href="Jailbreak/G2All/index.html">
- 🔓 G2All
- <small>Original Karo Host</small>
-</a>
+<div class="buttons">
 
-<a class="choice" href="Jailbreak/14.04/index.html">
- 🔓 14.04
- <small>PS4 Firmware 14.04</small>
-</a>
+    <a class="choice" href="Jailbreak/G2All/index.html">
+        🔓 G2All
+    </a>
 
-<a class="choice" href="Jailbreak/14.05/index.html">
- 🔓 14.05
- <small>PS4 Firmware 14.05</small>
-</a>
+    <a class="choice" href="Jailbreak/14.04/index.html">
+        🔓 14.04
+    </a>
 
-<a class="back" href="index.html">← ГЛАВНАЯ</a>
-</main>
+    <a class="choice" href="Jailbreak/14.05/index.html">
+        🔓 14.05
+    </a>
+
+</div>
 
 <footer>
- GAMEKULOB © 2026<br>
- TEL: 988404086
+    GAMEKULOB © 2026<br>
+    TEL: 988404086
 </footer>
 
 </body>
