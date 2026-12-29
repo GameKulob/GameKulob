@@ -4,99 +4,178 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>GAMEKULOB | PS4 Homebrew Center</title>
+
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#050b18;
- color:white;
+* {
+    box-sizing: border-box;
 }
-header{
- text-align:center;
- padding:45px 15px;
- background:linear-gradient(135deg,#06152f,#092b62,#050b18);
- border-bottom:2px solid #087cff;
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #050b18;
+    color: white;
 }
-.logo{
- color:#27aaff;
- font-size:42px;
- font-weight:900;
- text-shadow:0 0 12px #078cff,0 0 28px #078cff;
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 55px 15px;
+    background: linear-gradient(135deg, #06152f, #092b62, #050b18);
+    border-bottom: 2px solid #078cff;
 }
-header p{color:#b9d9ff;letter-spacing:3px}
-main{max-width:1000px;margin:35px auto;padding:15px}
-h2{color:#35aaff;text-align:center}
-.cards{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
- gap:20px;
+
+.owner {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #078cff;
 }
-.card{
- background:#0b1930;
- border:1px solid #087cff;
- border-radius:14px;
- padding:25px;
- text-align:center;
- box-shadow:0 0 15px #006eff33;
+
+.logo {
+    font-size: 48px;
+    font-weight: 900;
+    color: #25aaff;
+    text-shadow: 0 0 12px #078cff, 0 0 30px #078cff;
 }
-.card h3{color:#36aaff;font-size:23px}
-.card p{color:#c4d6ee;line-height:1.6}
-.card a{
- display:inline-block;
- background:#087cff;
- color:white;
- padding:11px 22px;
- border-radius:7px;
- text-decoration:none;
- font-weight:bold;
+
+header p {
+    color: #b9d9ff;
+    letter-spacing: 3px;
 }
-.card a:hover{background:#35aaff;box-shadow:0 0 15px #078cff}
-footer{
- text-align:center;
- padding:30px;
- color:#7894b8;
- border-top:1px solid #12365e;
- margin-top:50px;
+
+/* MAIN */
+main {
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 15px;
+}
+
+h2 {
+    text-align: center;
+    color: #35aaff;
+    margin-bottom: 35px;
+    font-size: 28px;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #0b1930;
+    border: 1px solid #087cff;
+    border-radius: 18px;
+    padding: 40px 25px;
+    text-align: center;
+    box-shadow: 0 0 20px #006eff33;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 25px #078cff88;
+}
+
+.card h3 {
+    color: #35aaff;
+    font-size: 30px;
+}
+
+.card p {
+    color: #c4d6ee;
+    line-height: 1.7;
+    min-height: 55px;
+}
+
+.card a {
+    display: inline-block;
+    background: #087cff;
+    color: white;
+    padding: 13px 35px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    background: #35aaff;
+    box-shadow: 0 0 15px #078cff;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #7894b8;
+    border-top: 1px solid #12365e;
+    margin-top: 60px;
+    line-height: 1.8;
+}
+
+.phone {
+    color: #35aaff;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 10px #078cff;
 }
 </style>
 </head>
+
 <body>
+
 <header>
- <div class="logo">🎮 GAMEKULOB</div>
- <p>PLAYSTATION 4 HOMEBREW CENTER</p>
+    <div class="owner">Muhammad Rahmatov</div>
+
+    <div class="logo">🎮 GAMEKULOB</div>
+
+    <p>PLAYSTATION 4 HOMEBREW CENTER</p>
 </header>
 
 <main>
- <h2>WELCOME TO GAMEKULOB</h2>
- <div class="cards">
-  <div class="card">
-   <h3>🔓 Jailbreak</h3>
-   <p>Информация о поддерживаемых прошивках PS4 и инструкции.</p>
-   <a href="jailbreak.html">Открыть</a>
-  </div>
-  <div class="card">
-   <h3>🛠 Homebrew</h3>
-   <p>Приложения и полезные инструменты для PlayStation 4.</p>
-   <a href="homebrew.html">Открыть</a>
-  </div>
-  <div class="card">
-   <h3>⚡ Payloads</h3>
-   <p>GoldHEN и другие полезные инструменты PS4.</p>
-   <a href="payloads.html">Открыть</a>
-  </div>
-  <div class="card">
-   <h3>🎮 Games</h3>
-   <p>Раздел игр, обновлений и информации.</p>
-   <a href="games.html">Открыть</a>
-  </div>
- </div>
+
+    <h2>WELCOME TO GAMEKULOB</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🔓 JAILBREAK</h3>
+            <p>
+                Информация о прошивках PS4,
+                поддержке и инструкциях.
+            </p>
+            <a href="jailbreak.html">ОТКРЫТЬ</a>
+        </div>
+
+        <div class="card">
+            <h3>🎮 GAMES</h3>
+            <p>
+                Игры PlayStation 4,
+                обновления и информация.
+            </p>
+            <a href="games.html">ОТКРЫТЬ</a>
+        </div>
+
+    </div>
+
 </main>
 
 <footer>
- GAMEKULOB © 2026<br>
- PLAYSTATION 4 HOMEBREW CENTER
+    GAMEKULOB © 2026<br>
+    PLAYSTATION 4 HOMEBREW CENTER
+
+    <br><br>
+
+    <div class="phone">
+        TEL: 988404086
+    </div>
 </footer>
+
 </body>
 </html>
